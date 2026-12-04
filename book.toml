@@ -1,0 +1,13 @@
+[book]
+title = "Semester 4"
+description = "Semester 4 notes"
+authors = ["Aravind K.B"]
+language = "en"
+
+[output.html]
+git-repository-url = "https://codeberg.org/kann4n/notes"
+git-repository-icon = "fas-code-fork"
+mathjax-support = true
+
+[output.html.code.hidelines]
+python = "~"
